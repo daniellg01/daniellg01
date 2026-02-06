@@ -58,18 +58,6 @@ A passionate Computer Science Engineer from Havana, Cuba, with a proven track re
 
 </div>
 
-## <p align="center">📊 GitHub Analytics</p>
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=daniellg01&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=1A1B27&title_color=00BFFF&icon_color=00BFFF&text_color=c9d1d9"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daniellg01&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=00BFFF&text_color=c9d1d9"/>
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=daniellg01&theme=tokyonight&hide_border=true&background=1A1B27&stroke=00BFFF&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" alt="GitHub Streak"/>
-</div>
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=daniellg01&custom_title=Contribution%20Graph&bg_color=1A1B27&color=c9d1d9&line=00BFFF&point=ffffff&area_color=00BFFF&area=true&hide_border=true&theme=tokyo-night" alt="Contribution Graph"/>
-</div>
-
 ## 🤝 Connect With Me
 
 <div align="center">
