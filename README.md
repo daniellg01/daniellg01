@@ -18,7 +18,6 @@ A passionate Computer Science Engineer from Havana, Cuba, with a proven track re
 - 🌍 Based in Havana, Cuba
 - 💼 Fullstack Web Developer
 - 🤝 Open to collaborating on open-source web applications and AI projects
-- 📫 Reach me at [lozanodevelopment01@gmail.com](mailto:lozanodevelopment01@gmail.com)
 - ⚡ Always learning and growing in tech
 
 ## <p align="center">🛠️ Tech Arsenal & Skills</p>
