@@ -4,9 +4,7 @@
 
 <div align="center">
   <img src="https://img.shields.io/badge/Based_in-Havana,_Cuba-FF4949?style=for-the-badge&logo=google-maps&logoColor=white" />
-  <a href="mailto:lozanodevelopment01@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-Email-FF4949?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+ 
   <a href="https://github.com/daniellg01">
     <img src="https://img.shields.io/github/followers/daniellg01?logo=github&style=for-the-badge&color=FF4949&labelColor=1c1917" />
   </a>
