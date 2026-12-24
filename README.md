@@ -1,7 +1,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=FF4949&center=true&vCenter=true&random=false&width=435&lines=Hi%2C+I'm+Daniel+Lozano+%F0%9F%91%8B;Fullstack+Developer;AI+Enthusiast" alt="Typing SVG" />
 </div>
-
 <div align="center">
   <img src="https://img.shields.io/badge/Based_in-Havana,_Cuba-FF4949?style=for-the-badge&logo=google-maps&logoColor=white" />
   <a href="https://github.com/daniellg01">
